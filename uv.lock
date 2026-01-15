@@ -1,0 +1,60 @@
+version = 1
+revision = 3
+requires-python = ">=3.14"
+
+[[package]]
+name = "avulto"
+version = "0.2.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/87/819a5b3cdd94d06bf6f9d0b229c8e09fbdc8444f056b239ede17eb34be2d/avulto-0.2.5.tar.gz", hash = "sha256:6160975df548e71be5e39fea1db7d205261bfb29243d7ad3626b87377f84dc81", size = 76300, upload-time = "2025-12-24T10:55:51.89Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/eb/0b/51722cb050db788de66667a7f47cb9438534dd2ba2b26de23178914bc4f4/avulto-0.2.5-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:bc641628d23adf8b390ff1ee6d81d40adde9626653f3f778eafb0be928fc4f6c", size = 2807628, upload-time = "2025-12-24T10:55:23.361Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/c3/293fb52702e810c674b3ba0cb2258fca0e0d70abf52f721b2f63812e9f22/avulto-0.2.5-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:dcd7a0d563b73347671fd97ba51fbfc83d451831610d7c3158f33036d85b3fca", size = 3124924, upload-time = "2025-12-24T10:55:04.655Z" },
+    { url = "https://files.pythonhosted.org/packages/44/c2/e7742b58adaf9f566310f3b04c9795ccf9cf7834c741c67050b795219c37/avulto-0.2.5-cp314-cp314-manylinux_2_28_i686.whl", hash = "sha256:1b80c9e797eda5a2390e3b87e8327ac0e7c31fe43bcf84fb1a43f8a08be36d63", size = 3369345, upload-time = "2025-12-24T10:55:12.114Z" },
+    { url = "https://files.pythonhosted.org/packages/4a/fa/88542c2292cdeba0bfc0916c488d2ad949d38cd5f1021ccc6d70f52a61bd/avulto-0.2.5-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:2611a664f3e70680d007bf5836fdb03599eab9e3692b197b06e915e1169a2075", size = 3184891, upload-time = "2025-12-24T10:55:17.46Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/34/104239ec8bfd8a86fd97719ef36a15e743baf768c57a874aa3e9668b9cef/avulto-0.2.5-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:eeef7e89229f3f131c282b80037106c7c21772ca616321185d08b1ba2348534d", size = 3306739, upload-time = "2025-12-24T10:55:30.747Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/ba/cc2366fb9752d1c248054ca1ce326da95ead7fe957754a1b2c5524bcb954/avulto-0.2.5-cp314-cp314-musllinux_1_2_i686.whl", hash = "sha256:58b7ab11c0b031c47a64db0dbba1fd8eb3d3fd21627f4220f0783a82fccb75f2", size = 3423419, upload-time = "2025-12-24T10:55:39.77Z" },
+    { url = "https://files.pythonhosted.org/packages/83/fc/ed150b628152b27121da19fbd993778f85210c8e69d234ec848e702d8310/avulto-0.2.5-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:60c86d77cd881c6e818e27ae8c469a4877d85a26c957252053184ca43458b992", size = 3427217, upload-time = "2025-12-24T10:55:48.404Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/ed/d7fdfcb1dfc3e32caf26381fa167e030036530200ed074c1772da7ea647c/avulto-0.2.5-cp314-cp314-win32.whl", hash = "sha256:5a39db99c309e4bf789c2bf1644ddf39fd296a64046b3ef5c470d5076ab8fa12", size = 2446457, upload-time = "2025-12-24T10:55:59.884Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/79/fbdf3fb1587c7cd4a28c839926d1e4ef729528f202ad90578938f3ee1bcd/avulto-0.2.5-cp314-cp314-win_amd64.whl", hash = "sha256:3639f18ef68d73ce71d21b24ca914c8a465a54f1e58af4866338301b3c6a89c1", size = 2658068, upload-time = "2025-12-24T10:55:57.184Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/b7/6097d7fc4092a029aa32e3d7f5065f3067e65443dd2ed8417595f3d079ca/avulto-0.2.5-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:12abcfc16c0881fc4bc6d3b5bc21b209f6337864a437446b15fb31d1e4237919", size = 3121329, upload-time = "2025-12-24T10:55:06.647Z" },
+    { url = "https://files.pythonhosted.org/packages/43/79/f7222f40aea22f09d42934ad9acbd7f97e225a7aeecd356ad89478b61d49/avulto-0.2.5-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:44048f77b3ad923fe6467cd63a380ce033c402fd0033ac168e64a87f108e80dc", size = 3304588, upload-time = "2025-12-24T10:55:32.34Z" },
+    { url = "https://files.pythonhosted.org/packages/17/d3/6c6d0f7ec3e2e84b6f4582869a375a828c9aa356565d4d96d395dc1ef268/avulto-0.2.5-cp314-cp314t-musllinux_1_2_i686.whl", hash = "sha256:41872d735eb03a00ccc526eed1d7a78805dffc8988e64dd108ecf4ae5064487f", size = 3420847, upload-time = "2025-12-24T10:55:41.558Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/65/8f19cfb4652a85141731c9e09596a14a35f3336a91f2447850b00fd7facc/avulto-0.2.5-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:fe5efb08b8362b374e2e1bc18d83176340961be9aa28aa67c0b79e151aa86f45", size = 3433682, upload-time = "2025-12-24T10:55:50.504Z" },
+]
+
+[[package]]
+name = "click"
+version = "8.3.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/3d/fa/656b739db8587d7b5dfa22e22ed02566950fbfbcdc20311993483657a5c0/click-8.3.1.tar.gz", hash = "sha256:12ff4785d337a1bb490bb7e9c2b1ee5da3112e94a8622f26a6c77f5d2fc6842a", size = 295065, upload-time = "2025-11-15T20:45:42.706Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/98/78/01c019cdb5d6498122777c1a43056ebb3ebfeef2076d9d026bfe15583b2b/click-8.3.1-py3-none-any.whl", hash = "sha256:981153a64e25f12d547d3426c367a4857371575ee7ad18df2a6183ab0545b2a6", size = 108274, upload-time = "2025-11-15T20:45:41.139Z" },
+]
+
+[[package]]
+name = "colorama"
+version = "0.4.6"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz", hash = "sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44", size = 27697, upload-time = "2022-10-25T02:36:22.414Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl", hash = "sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6", size = 25335, upload-time = "2022-10-25T02:36:20.889Z" },
+]
+
+[[package]]
+name = "ss13-misctools"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "avulto" },
+    { name = "click" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "avulto", specifier = ">=0.1.22" },
+    { name = "click", specifier = ">=8.3.1" },
+]

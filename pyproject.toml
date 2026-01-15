@@ -1,0 +1,10 @@
+[project]
+name = "ss13-misctools"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "avulto>=0.1.22",
+    "click>=8.3.1",
+]
